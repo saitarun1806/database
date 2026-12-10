@@ -902,49 +902,49 @@
               "code": "7-8-4-01R20",
               "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
               "internal": "24",
-              "external": "-",
-              "total": "-",
-              "result": "F"
+              "external": "27",
+              "total": "51",
+              "result": "P"
             },
             {
               "code": "7-8-4-02R20",
               "name": "SIMULATION AND MODELING",
               "internal": "37",
-              "external": "-",
-              "total": "-",
-              "result": "F"
+              "external": "43",
+              "total": "80",
+              "result": "P"
             },
             {
               "code": "7-3-4-03R20",
               "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
               "internal": "20",
-              "external": "0",
-              "total": "20",
-              "result": "F"
+              "external": "30",
+              "total": "50",
+              "result": "P"
             },
             {
               "code": "7-8-4-04R20",
               "name": "COMPUTER ORIENTED NUMERICAL METHODS",
               "internal": "30",
-              "external": "-",
-              "total": "-",
-              "result": "F"
+              "external": "53",
+              "total": "83",
+              "result": "P"
             },
             {
               "code": "7-8-4-05R20",
               "name": "COMPUTER ORGANIZATION",
               "internal": "30",
-              "external": "-",
-              "total": "-",
-              "result": "F"
+              "external": "37",
+              "total": "67",
+              "result": "P"
             },
             {
               "code": "7-8-4-06R20",
               "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
               "internal": "35",
-              "external": "-",
-              "total": "-",
-              "result": "F"
+              "external": "41",
+              "total": "76",
+              "result": "P"
             },
             {
               "code": "7-8-4-R20P1",
@@ -1348,9 +1348,9 @@
               "code": "7-8-4-01R20",
               "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
               "internal": "17",
-              "external": "13",
-              "total": "30",
-              "result": "F"
+              "external": "33",
+              "total": "50",
+              "result": "P"
             },
             {
               "code": "7-8-4-02R20",
@@ -3862,9 +3862,9 @@
               "code": "7-3-4-03R20",
               "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
               "internal": "16",
-              "external": "13",
-              "total": "29",
-              "result": "F"
+              "external": "30",
+              "total": "46",
+              "result": "P"
             },
             {
               "code": "7-8-4-04R20",
@@ -4058,9 +4058,9 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "10",
-              "external": "15",
-              "total": "25",
-              "result": "F"
+              "external": "41",
+              "total": "51",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
@@ -4942,9 +4942,9 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "11",
-              "external": "17",
-              "total": "28",
-              "result": "F"
+              "external": "45",
+              "total": "56",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
@@ -6068,9 +6068,9 @@
               "code": "7-8-4-01R20",
               "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
               "internal": "13",
-              "external": "1",
-              "total": "14",
-              "result": "F"
+              "external": "28",
+              "total": "41",
+              "result": "P"
             },
             {
               "code": "7-8-4-02R20",
@@ -6506,9 +6506,9 @@
               "code": "7-8-4-01R20",
               "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
               "internal": "4",
-              "external": "5",
-              "total": "9",
-              "result": "F"
+              "external": "36",
+              "total": "40",
+              "result": "P"
             },
             {
               "code": "7-8-4-02R20",
@@ -6742,9 +6742,9 @@
               "code": "7-0-1-11R20",
               "name": "PROBABILITY & STATISTICS",
               "internal": "7",
-              "external": "27",
-              "total": "34",
-              "result": "F"
+              "external": "39",
+              "total": "46",
+              "result": "P"
             },
             {
               "code": "7-0-1-R20P2",
@@ -7844,17 +7844,17 @@
               "code": "7-8-4-02R20",
               "name": "SIMULATION AND MODELING",
               "internal": "26",
-              "external": "16",
-              "total": "42",
-              "result": "F"
+              "external": "24",
+              "total": "50",
+              "result": "P"
             },
             {
               "code": "7-3-4-03R20",
               "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
               "internal": "24",
-              "external": "17",
-              "total": "41",
-              "result": "F"
+              "external": "24",
+              "total": "48",
+              "result": "P"
             },
             {
               "code": "7-8-4-04R20",
@@ -8048,9 +8048,9 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "13",
-              "external": "18",
-              "total": "31",
-              "result": "F"
+              "external": "40",
+              "total": "53",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
@@ -8282,49 +8282,49 @@
               "code": "7-8-4-01R20",
               "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
               "internal": "21",
-              "external": "-",
-              "total": "-",
-              "result": "F"
+              "external": "37",
+              "total": "58",
+              "result": "P"
             },
             {
               "code": "7-8-4-02R20",
               "name": "SIMULATION AND MODELING",
               "internal": "34",
-              "external": "-",
-              "total": "-",
-              "result": "F"
+              "external": "28",
+              "total": "62",
+              "result": "P"
             },
             {
               "code": "7-3-4-03R20",
               "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
               "internal": "24",
-              "external": "-",
-              "total": "-",
-              "result": "F"
+              "external": "48",
+              "total": "72",
+              "result": "P"
             },
             {
               "code": "7-8-4-04R20",
               "name": "COMPUTER ORIENTED NUMERICAL METHODS",
               "internal": "22",
-              "external": "-",
-              "total": "-",
-              "result": "F"
+              "external": "52",
+              "total": "74",
+              "result": "P"
             },
             {
               "code": "7-8-4-05R20",
               "name": "COMPUTER ORGANIZATION",
               "internal": "26",
-              "external": "0",
-              "total": "26",
-              "result": "F"
+              "external": "34",
+              "total": "60",
+              "result": "P"
             },
             {
               "code": "7-8-4-06R20",
               "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
               "internal": "34",
-              "external": "-",
-              "total": "-",
-              "result": "F"
+              "external": "37",
+              "total": "71",
+              "result": "P"
             },
             {
               "code": "7-8-4-R20P1",
@@ -10966,32 +10966,32 @@
               "code": "7-8-4-02R20",
               "name": "SIMULATION AND MODELING",
               "internal": "15",
-              "external": "4",
-              "total": "19",
-              "result": "F"
+              "external": "26",
+              "total": "41",
+              "result": "P"
             },
             {
               "code": "7-3-4-03R20",
               "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
               "internal": "24",
-              "external": "0",
-              "total": "24",
-              "result": "F"
+              "external": "24",
+              "total": "48",
+              "result": "P"
             },
             {
               "code": "7-8-4-04R20",
               "name": "COMPUTER ORIENTED NUMERICAL METHODS",
               "internal": "9",
-              "external": "0",
-              "total": "9",
-              "result": "F"
+              "external": "32",
+              "total": "41",
+              "result": "P"
             },
             {
               "code": "7-8-4-05R20",
               "name": "COMPUTER ORGANIZATION",
               "internal": "2",
-              "external": "0",
-              "total": "2",
+              "external": "19",
+              "total": "21",
               "result": "F"
             },
             {
@@ -14292,9 +14292,9 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "13",
-              "external": "18",
-              "total": "31",
-              "result": "F"
+              "external": "40",
+              "total": "53",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
@@ -16522,9 +16522,9 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "11",
-              "external": "24",
-              "total": "35",
-              "result": "F"
+              "external": "40",
+              "total": "51",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
@@ -16756,9 +16756,9 @@
               "code": "7-8-4-01R20",
               "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
               "internal": "15",
-              "external": "10",
-              "total": "25",
-              "result": "F"
+              "external": "25",
+              "total": "40",
+              "result": "P"
             },
             {
               "code": "7-8-4-02R20",
@@ -16780,9 +16780,9 @@
               "code": "7-8-4-04R20",
               "name": "COMPUTER ORIENTED NUMERICAL METHODS",
               "internal": "8",
-              "external": "16",
-              "total": "24",
-              "result": "F"
+              "external": "39",
+              "total": "47",
+              "result": "P"
             },
             {
               "code": "7-8-4-05R20",
@@ -17114,9 +17114,9 @@
               "code": "7-8-4-06R20",
               "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
               "internal": "20",
-              "external": "18",
-              "total": "38",
-              "result": "F"
+              "external": "30",
+              "total": "50",
+              "result": "P"
             },
             {
               "code": "7-8-4-R20P1",
@@ -18378,17 +18378,17 @@
               "code": "7-8-4-01R20",
               "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
               "internal": "10",
-              "external": "12",
-              "total": "22",
+              "external": "14",
+              "total": "24",
               "result": "F"
             },
             {
               "code": "7-8-4-02R20",
               "name": "SIMULATION AND MODELING",
               "internal": "12",
-              "external": "18",
-              "total": "30",
-              "result": "F"
+              "external": "37",
+              "total": "49",
+              "result": "P"
             },
             {
               "code": "7-3-4-03R20",
@@ -19022,9 +19022,9 @@
               "code": "7-8-4-01R20",
               "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
               "internal": "17",
-              "external": "15",
-              "total": "32",
-              "result": "F"
+              "external": "32",
+              "total": "49",
+              "result": "P"
             },
             {
               "code": "7-8-4-02R20",
@@ -19038,9 +19038,9 @@
               "code": "7-3-4-03R20",
               "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
               "internal": "26",
-              "external": "15",
-              "total": "41",
-              "result": "F"
+              "external": "24",
+              "total": "50",
+              "result": "P"
             },
             {
               "code": "7-8-4-04R20",
@@ -34662,33 +34662,33 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "8",
-              "external": "AB",
-              "total": "8",
-              "result": "F"
+              "external": "35",
+              "total": "43",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
               "name": "MODERN PHYSICS",
               "internal": "8",
-              "external": "AB",
-              "total": "8",
+              "external": "9",
+              "total": "17",
               "result": "F"
             },
             {
               "code": "7-0-1-08R20",
               "name": "PROGRAMMING FOR PROBLEM SOLVING",
               "internal": "8",
-              "external": "AB",
-              "total": "8",
+              "external": "12",
+              "total": "20",
               "result": "F"
             },
             {
               "code": "7-0-1-11R20",
               "name": "PROBABILITY & STATISTICS",
               "internal": "1",
-              "external": "AB",
-              "total": "1",
-              "result": "F"
+              "external": "40",
+              "total": "41",
+              "result": "P"
             },
             {
               "code": "7-0-1-R20P2",
@@ -34788,6 +34788,82 @@
               "internal": "56",
               "external": "0",
               "total": "56",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "24",
+              "external": "2",
+              "total": "26",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "15",
+              "external": "25",
+              "total": "40",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "20",
+              "external": "24",
+              "total": "44",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "10",
+              "external": "0",
+              "total": "10",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "20",
+              "external": "24",
+              "total": "44",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "16",
+              "external": "14",
+              "total": "30",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "34",
+              "external": "56",
+              "total": "90",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "30",
+              "external": "46",
+              "total": "76",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "30",
+              "external": "50",
+              "total": "80",
               "result": "P"
             }
           ]
@@ -34993,6 +35069,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "34",
+              "external": "34",
+              "total": "68",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "30",
+              "external": "48",
+              "total": "78",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "31",
+              "external": "30",
+              "total": "61",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "37",
+              "external": "55",
+              "total": "92",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "36",
+              "external": "44",
+              "total": "80",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "32",
+              "external": "50",
+              "total": "82",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "38",
+              "external": "57",
+              "total": "95",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "34",
+              "external": "54",
+              "total": "88",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "38",
+              "external": "56",
+              "total": "94",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -35191,6 +35343,82 @@
               "name": "CONSTITUTION OF INDIA",
               "internal": "92",
               "external": "0",
+              "total": "92",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "34",
+              "external": "34",
+              "total": "68",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "32",
+              "external": "50",
+              "total": "82",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "27",
+              "external": "40",
+              "total": "67",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "33",
+              "external": "55",
+              "total": "88",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "34",
+              "external": "41",
+              "total": "75",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "36",
+              "external": "45",
+              "total": "81",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "37",
+              "external": "57",
+              "total": "94",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "33",
+              "external": "57",
+              "total": "90",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "37",
+              "external": "55",
               "total": "92",
               "result": "P"
             }
@@ -35397,6 +35625,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "32",
+              "external": "27",
+              "total": "59",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "35",
+              "external": "50",
+              "total": "85",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "24",
+              "external": "36",
+              "total": "60",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "26",
+              "external": "52",
+              "total": "78",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "35",
+              "external": "47",
+              "total": "82",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "38",
+              "external": "49",
+              "total": "87",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "38",
+              "external": "58",
+              "total": "96",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "35",
+              "external": "56",
+              "total": "91",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "38",
+              "external": "56",
+              "total": "94",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -35599,6 +35903,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "30",
+              "external": "26",
+              "total": "56",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "30",
+              "external": "33",
+              "total": "63",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "28",
+              "external": "32",
+              "total": "60",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "31",
+              "external": "55",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "33",
+              "external": "36",
+              "total": "69",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "36",
+              "external": "44",
+              "total": "80",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "38",
+              "external": "58",
+              "total": "96",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "30",
+              "external": "54",
+              "total": "84",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "38",
+              "external": "58",
+              "total": "96",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -35738,9 +36118,9 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "7",
-              "external": "7",
-              "total": "14",
-              "result": "F"
+              "external": "40",
+              "total": "47",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
@@ -35864,6 +36244,82 @@
               "internal": "86",
               "external": "0",
               "total": "86",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "26",
+              "external": "14",
+              "total": "40",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "23",
+              "external": "28",
+              "total": "51",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "23",
+              "external": "24",
+              "total": "47",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "17",
+              "external": "40",
+              "total": "57",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "28",
+              "external": "30",
+              "total": "58",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "24",
+              "external": "34",
+              "total": "58",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "33",
+              "external": "57",
+              "total": "90",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "32",
+              "external": "50",
+              "total": "82",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "37",
+              "external": "55",
+              "total": "92",
               "result": "P"
             }
           ]
@@ -36069,6 +36525,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "36",
+              "external": "35",
+              "total": "71",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "29",
+              "external": "38",
+              "total": "67",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "28",
+              "external": "38",
+              "total": "66",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "35",
+              "external": "51",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "36",
+              "external": "40",
+              "total": "76",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "34",
+              "external": "47",
+              "total": "81",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "38",
+              "external": "58",
+              "total": "96",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "34",
+              "external": "54",
+              "total": "88",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "38",
+              "external": "56",
+              "total": "94",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -36268,6 +36800,82 @@
               "internal": "80",
               "external": "0",
               "total": "80",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "38",
+              "external": "24",
+              "total": "62",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "28",
+              "external": "40",
+              "total": "68",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "24",
+              "external": "44",
+              "total": "68",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "26",
+              "external": "40",
+              "total": "66",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "31",
+              "external": "26",
+              "total": "57",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "34",
+              "external": "42",
+              "total": "76",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "36",
+              "external": "57",
+              "total": "93",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "30",
+              "external": "55",
+              "total": "85",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "34",
+              "external": "53",
+              "total": "87",
               "result": "P"
             }
           ]
@@ -36473,6 +37081,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "34",
+              "external": "34",
+              "total": "68",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "31",
+              "external": "40",
+              "total": "71",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "24",
+              "external": "40",
+              "total": "64",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "29",
+              "external": "56",
+              "total": "85",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "36",
+              "external": "46",
+              "total": "82",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "38",
+              "external": "45",
+              "total": "83",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "37",
+              "external": "57",
+              "total": "94",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "31",
+              "external": "56",
+              "total": "87",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "38",
+              "external": "56",
+              "total": "94",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -36675,6 +37359,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "30",
+              "external": "35",
+              "total": "65",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "26",
+              "external": "45",
+              "total": "71",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "22",
+              "external": "38",
+              "total": "60",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "29",
+              "external": "51",
+              "total": "80",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "36",
+              "external": "38",
+              "total": "74",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "35",
+              "external": "49",
+              "total": "84",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "36",
+              "external": "57",
+              "total": "93",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "34",
+              "external": "55",
+              "total": "89",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "36",
+              "external": "53",
+              "total": "89",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -36748,16 +37508,16 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "16",
-              "external": "14",
-              "total": "30",
-              "result": "F"
+              "external": "42",
+              "total": "58",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
               "name": "MODERN PHYSICS",
               "internal": "26",
-              "external": "15",
-              "total": "41",
+              "external": "18",
+              "total": "44",
               "result": "F"
             },
             {
@@ -36874,6 +37634,82 @@
               "internal": "82",
               "external": "0",
               "total": "82",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "27",
+              "external": "24",
+              "total": "51",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "34",
+              "external": "41",
+              "total": "75",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "27",
+              "external": "38",
+              "total": "65",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "24",
+              "external": "48",
+              "total": "72",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "34",
+              "external": "33",
+              "total": "67",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "38",
+              "external": "48",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "37",
+              "external": "56",
+              "total": "93",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "33",
+              "external": "54",
+              "total": "87",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "35",
+              "external": "52",
+              "total": "87",
               "result": "P"
             }
           ]
@@ -37079,6 +37915,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "24",
+              "external": "33",
+              "total": "57",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "30",
+              "external": "38",
+              "total": "68",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "23",
+              "external": "24",
+              "total": "47",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "30",
+              "external": "50",
+              "total": "80",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "33",
+              "external": "37",
+              "total": "70",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "35",
+              "external": "48",
+              "total": "83",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "36",
+              "external": "58",
+              "total": "94",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "35",
+              "external": "55",
+              "total": "90",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "33",
+              "external": "51",
+              "total": "84",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -37281,6 +38193,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "32",
+              "external": "31",
+              "total": "63",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "26",
+              "external": "30",
+              "total": "56",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "36",
+              "total": "52",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "30",
+              "external": "56",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "32",
+              "external": "30",
+              "total": "62",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "30",
+              "external": "34",
+              "total": "64",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "35",
+              "external": "58",
+              "total": "93",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "35",
+              "external": "49",
+              "total": "84",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "32",
+              "external": "50",
+              "total": "82",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -37354,9 +38342,9 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "4",
-              "external": "8",
-              "total": "12",
-              "result": "F"
+              "external": "40",
+              "total": "44",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
@@ -37378,9 +38366,9 @@
               "code": "7-0-1-11R20",
               "name": "PROBABILITY & STATISTICS",
               "internal": "5",
-              "external": "0",
-              "total": "5",
-              "result": "F"
+              "external": "40",
+              "total": "45",
+              "result": "P"
             },
             {
               "code": "7-0-1-R20P2",
@@ -37480,6 +38468,82 @@
               "internal": "73",
               "external": "0",
               "total": "73",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "24",
+              "external": "4",
+              "total": "28",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "18",
+              "external": "17",
+              "total": "35",
+              "result": "F"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "6",
+              "total": "22",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "10",
+              "external": "10",
+              "total": "20",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "16",
+              "external": "14",
+              "total": "30",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "16",
+              "external": "24",
+              "total": "40",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "31",
+              "external": "54",
+              "total": "85",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "31",
+              "external": "55",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "30",
+              "external": "50",
+              "total": "80",
               "result": "P"
             }
           ]
@@ -37685,6 +38749,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "32",
+              "external": "40",
+              "total": "72",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "30",
+              "external": "47",
+              "total": "77",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "20",
+              "external": "44",
+              "total": "64",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "28",
+              "external": "53",
+              "total": "81",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "34",
+              "external": "46",
+              "total": "80",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "36",
+              "external": "53",
+              "total": "89",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "38",
+              "external": "58",
+              "total": "96",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "32",
+              "external": "54",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "36",
+              "external": "54",
+              "total": "90",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -37884,6 +39024,82 @@
               "internal": "91",
               "external": "0",
               "total": "91",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "34",
+              "external": "43",
+              "total": "77",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "37",
+              "external": "50",
+              "total": "87",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "36",
+              "external": "40",
+              "total": "76",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "31",
+              "external": "55",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "33",
+              "external": "51",
+              "total": "84",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "37",
+              "external": "52",
+              "total": "89",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "38",
+              "external": "58",
+              "total": "96",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "37",
+              "external": "56",
+              "total": "93",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "38",
+              "external": "58",
+              "total": "96",
               "result": "P"
             }
           ]
@@ -38089,6 +39305,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "25",
+              "external": "25",
+              "total": "50",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "22",
+              "external": "40",
+              "total": "62",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "40",
+              "total": "56",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "17",
+              "external": "55",
+              "total": "72",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "30",
+              "external": "38",
+              "total": "68",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "32",
+              "external": "40",
+              "total": "72",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "36",
+              "external": "56",
+              "total": "92",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "33",
+              "external": "53",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "35",
+              "external": "56",
+              "total": "91",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -38288,6 +39580,82 @@
               "internal": "65",
               "external": "0",
               "total": "65",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "35",
+              "external": "24",
+              "total": "59",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "27",
+              "external": "40",
+              "total": "67",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "40",
+              "total": "56",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "25",
+              "external": "54",
+              "total": "79",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "27",
+              "external": "35",
+              "total": "62",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "30",
+              "external": "38",
+              "total": "68",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "36",
+              "external": "55",
+              "total": "91",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "29",
+              "external": "50",
+              "total": "79",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "33",
+              "external": "51",
+              "total": "84",
               "result": "P"
             }
           ]
@@ -38493,6 +39861,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "26",
+              "external": "15",
+              "total": "41",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "16",
+              "external": "30",
+              "total": "46",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "24",
+              "total": "40",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "20",
+              "external": "50",
+              "total": "70",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "18",
+              "external": "32",
+              "total": "50",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "18",
+              "external": "28",
+              "total": "46",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "35",
+              "external": "55",
+              "total": "90",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "30",
+              "external": "48",
+              "total": "78",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "30",
+              "external": "50",
+              "total": "80",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -38692,6 +40136,82 @@
               "internal": "90",
               "external": "0",
               "total": "90",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "33",
+              "external": "24",
+              "total": "57",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "29",
+              "external": "44",
+              "total": "73",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "20",
+              "external": "30",
+              "total": "50",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "28",
+              "external": "52",
+              "total": "80",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "38",
+              "external": "51",
+              "total": "89",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "35",
+              "external": "52",
+              "total": "87",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "38",
+              "external": "56",
+              "total": "94",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "29",
+              "external": "54",
+              "total": "83",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "29",
+              "external": "51",
+              "total": "80",
               "result": "P"
             }
           ]
@@ -38897,6 +40417,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "36",
+              "external": "30",
+              "total": "66",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "27",
+              "external": "50",
+              "total": "77",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "20",
+              "external": "32",
+              "total": "52",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "25",
+              "external": "51",
+              "total": "76",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "31",
+              "external": "44",
+              "total": "75",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "30",
+              "external": "44",
+              "total": "74",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "37",
+              "external": "55",
+              "total": "92",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "33",
+              "external": "51",
+              "total": "84",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "38",
+              "external": "54",
+              "total": "92",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -38970,9 +40566,9 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "20",
-              "external": "15",
-              "total": "35",
-              "result": "F"
+              "external": "50",
+              "total": "70",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
@@ -39099,6 +40695,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "39",
+              "external": "38",
+              "total": "77",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "32",
+              "external": "45",
+              "total": "77",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "32",
+              "external": "42",
+              "total": "74",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "34",
+              "external": "55",
+              "total": "89",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "38",
+              "external": "40",
+              "total": "78",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "33",
+              "external": "46",
+              "total": "79",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "38",
+              "external": "58",
+              "total": "96",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "37",
+              "external": "55",
+              "total": "92",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "36",
+              "external": "52",
+              "total": "88",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -39172,9 +40844,9 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "16",
-              "external": "18",
-              "total": "34",
-              "result": "F"
+              "external": "40",
+              "total": "56",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
@@ -39298,6 +40970,82 @@
               "internal": "54",
               "external": "0",
               "total": "54",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "29",
+              "external": "31",
+              "total": "60",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "27",
+              "external": "33",
+              "total": "60",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "24",
+              "total": "40",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "24",
+              "external": "52",
+              "total": "76",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "32",
+              "external": "46",
+              "total": "78",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "28",
+              "external": "36",
+              "total": "64",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "37",
+              "external": "55",
+              "total": "92",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "36",
+              "external": "51",
+              "total": "87",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "28",
+              "external": "53",
+              "total": "81",
               "result": "P"
             }
           ]
@@ -39503,6 +41251,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "38",
+              "external": "36",
+              "total": "74",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "33",
+              "external": "36",
+              "total": "69",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "42",
+              "total": "58",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "34",
+              "external": "55",
+              "total": "89",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "36",
+              "external": "44",
+              "total": "80",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "31",
+              "external": "45",
+              "total": "76",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "37",
+              "external": "55",
+              "total": "92",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "34",
+              "external": "52",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "36",
+              "external": "50",
+              "total": "86",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -39702,6 +41526,82 @@
               "internal": "86",
               "external": "0",
               "total": "86",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "34",
+              "external": "29",
+              "total": "63",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "30",
+              "external": "38",
+              "total": "68",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "23",
+              "external": "40",
+              "total": "63",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "30",
+              "external": "52",
+              "total": "82",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "34",
+              "external": "44",
+              "total": "78",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "33",
+              "external": "45",
+              "total": "78",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "35",
+              "external": "56",
+              "total": "91",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "36",
+              "external": "54",
+              "total": "90",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "38",
+              "external": "56",
+              "total": "94",
               "result": "P"
             }
           ]
@@ -39907,6 +41807,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "35",
+              "external": "32",
+              "total": "67",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "32",
+              "external": "33",
+              "total": "65",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "29",
+              "external": "40",
+              "total": "69",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "40",
+              "external": "54",
+              "total": "94",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "38",
+              "external": "40",
+              "total": "78",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "36",
+              "external": "50",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "38",
+              "external": "58",
+              "total": "96",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "36",
+              "external": "55",
+              "total": "91",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "34",
+              "external": "53",
+              "total": "87",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -39980,33 +41956,33 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "6",
-              "external": "AB",
-              "total": "6",
-              "result": "F"
+              "external": "40",
+              "total": "46",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
               "name": "MODERN PHYSICS",
               "internal": "9",
-              "external": "AB",
-              "total": "9",
+              "external": "14",
+              "total": "23",
               "result": "F"
             },
             {
               "code": "7-0-1-08R20",
               "name": "PROGRAMMING FOR PROBLEM SOLVING",
               "internal": "22",
-              "external": "AB",
-              "total": "22",
+              "external": "14",
+              "total": "36",
               "result": "F"
             },
             {
               "code": "7-0-1-11R20",
               "name": "PROBABILITY & STATISTICS",
               "internal": "9",
-              "external": "AB",
-              "total": "9",
-              "result": "F"
+              "external": "40",
+              "total": "49",
+              "result": "P"
             },
             {
               "code": "7-0-1-R20P2",
@@ -40106,6 +42082,82 @@
               "internal": "47",
               "external": "0",
               "total": "47",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "25",
+              "external": "13",
+              "total": "38",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "20",
+              "external": "31",
+              "total": "51",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "24",
+              "total": "40",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "11",
+              "external": "39",
+              "total": "50",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "18",
+              "external": "26",
+              "total": "44",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "26",
+              "external": "30",
+              "total": "56",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "34",
+              "external": "52",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "28",
+              "external": "50",
+              "total": "78",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "31",
+              "external": "50",
+              "total": "81",
               "result": "P"
             }
           ]
@@ -40311,6 +42363,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "31",
+              "external": "24",
+              "total": "55",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "23",
+              "external": "26",
+              "total": "49",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "34",
+              "total": "50",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "16",
+              "external": "50",
+              "total": "66",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "33",
+              "external": "32",
+              "total": "65",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "32",
+              "external": "40",
+              "total": "72",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "36",
+              "external": "56",
+              "total": "92",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "30",
+              "external": "54",
+              "total": "84",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "34",
+              "external": "52",
+              "total": "86",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -40513,6 +42641,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "32",
+              "external": "15",
+              "total": "47",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "25",
+              "external": "42",
+              "total": "67",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "24",
+              "total": "40",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "16",
+              "external": "50",
+              "total": "66",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "28",
+              "external": "37",
+              "total": "65",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "30",
+              "external": "46",
+              "total": "76",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "34",
+              "external": "55",
+              "total": "89",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "34",
+              "external": "50",
+              "total": "84",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "38",
+              "external": "53",
+              "total": "91",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -40586,17 +42790,17 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "16",
-              "external": "10",
-              "total": "26",
-              "result": "F"
+              "external": "45",
+              "total": "61",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
               "name": "MODERN PHYSICS",
               "internal": "23",
-              "external": "18",
-              "total": "41",
-              "result": "F"
+              "external": "24",
+              "total": "47",
+              "result": "P"
             },
             {
               "code": "7-0-1-08R20",
@@ -40715,6 +42919,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "32",
+              "external": "32",
+              "total": "64",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "26",
+              "external": "37",
+              "total": "63",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "20",
+              "external": "46",
+              "total": "66",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "24",
+              "external": "51",
+              "total": "75",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "28",
+              "external": "40",
+              "total": "68",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "33",
+              "external": "48",
+              "total": "81",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "35",
+              "external": "55",
+              "total": "90",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "32",
+              "external": "52",
+              "total": "84",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "34",
+              "external": "52",
+              "total": "86",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -40794,9 +43074,9 @@
               "code": "7-0-1-07R20",
               "name": "MODERN PHYSICS",
               "internal": "8",
-              "external": "7",
-              "total": "15",
-              "result": "F"
+              "external": "34",
+              "total": "42",
+              "result": "P"
             }
           ]
         }
@@ -40856,8 +43136,8 @@
               "code": "7-0-1-07R20",
               "name": "MODERN PHYSICS",
               "internal": "5",
-              "external": "2",
-              "total": "7",
+              "external": "5",
+              "total": "10",
               "result": "F"
             }
           ]
@@ -41110,8 +43390,16 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "7",
-              "external": "18",
-              "total": "25",
+              "external": "40",
+              "total": "47",
+              "result": "P"
+            },
+            {
+              "code": "7-0-1-07R20",
+              "name": "MODERN PHYSICS",
+              "internal": "9",
+              "external": "8",
+              "total": "17",
               "result": "F"
             }
           ]
@@ -41296,9 +43584,9 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "7",
-              "external": "14",
-              "total": "21",
-              "result": "F"
+              "external": "40",
+              "total": "47",
+              "result": "P"
             },
             {
               "code": "7-0-1-R20P3",
@@ -41346,17 +43634,17 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "3",
-              "external": "0",
-              "total": "3",
-              "result": "F"
+              "external": "40",
+              "total": "43",
+              "result": "P"
             },
             {
               "code": "7-0-1-11R20",
               "name": "PROBABILITY & STATISTICS",
               "internal": "16",
-              "external": "-",
-              "total": "-",
-              "result": "F"
+              "external": "40",
+              "total": "56",
+              "result": "P"
             }
           ]
         },
@@ -41468,9 +43756,9 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "18",
-              "external": "18",
-              "total": "36",
-              "result": "F"
+              "external": "40",
+              "total": "58",
+              "result": "P"
             },
             {
               "code": "7-0-1-08R20",
@@ -41582,8 +43870,8 @@
               "code": "7-0-2-01R20",
               "name": "MATHEMATICS - II",
               "internal": "22",
-              "external": "15",
-              "total": "37",
+              "external": "17",
+              "total": "39",
               "result": "F"
             }
           ]
@@ -41630,16 +43918,16 @@
               "code": "7-0-1-01R20",
               "name": "MATHEMATICS - I",
               "internal": "16",
-              "external": "17",
-              "total": "33",
-              "result": "F"
+              "external": "40",
+              "total": "56",
+              "result": "P"
             },
             {
               "code": "7-0-1-07R20",
               "name": "MODERN PHYSICS",
               "internal": "9",
-              "external": "4",
-              "total": "13",
+              "external": "15",
+              "total": "24",
               "result": "F"
             }
           ]
@@ -41650,8 +43938,8 @@
               "code": "7-8-4-01R20",
               "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
               "internal": "9",
-              "external": "10",
-              "total": "19",
+              "external": "12",
+              "total": "21",
               "result": "F"
             },
             {
@@ -43185,6 +45473,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "24",
+              "external": "14",
+              "total": "38",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "28",
+              "external": "35",
+              "total": "63",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "24",
+              "external": "30",
+              "total": "54",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "8",
+              "external": "27",
+              "total": "35",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "28",
+              "external": "35",
+              "total": "63",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "22",
+              "external": "30",
+              "total": "52",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "35",
+              "external": "55",
+              "total": "90",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "35",
+              "external": "49",
+              "total": "84",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "38",
+              "external": "56",
+              "total": "94",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -43264,6 +45628,82 @@
               "internal": "91",
               "external": "0",
               "total": "91",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "36",
+              "external": "38",
+              "total": "74",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "36",
+              "external": "47",
+              "total": "83",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "28",
+              "external": "44",
+              "total": "72",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "34",
+              "external": "55",
+              "total": "89",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "36",
+              "external": "53",
+              "total": "89",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "38",
+              "external": "50",
+              "total": "88",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "38",
+              "external": "57",
+              "total": "95",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "36",
+              "external": "57",
+              "total": "93",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "38",
+              "external": "56",
+              "total": "94",
               "result": "P"
             }
           ]
@@ -43349,6 +45789,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "24",
+              "external": "5",
+              "total": "29",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "20",
+              "external": "26",
+              "total": "46",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "0",
+              "total": "16",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "10",
+              "external": "14",
+              "total": "24",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "16",
+              "external": "32",
+              "total": "48",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "16",
+              "external": "29",
+              "total": "45",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "31",
+              "external": "54",
+              "total": "85",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "33",
+              "external": "48",
+              "total": "81",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "34",
+              "external": "52",
+              "total": "86",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -43428,6 +45944,82 @@
               "internal": "58",
               "external": "0",
               "total": "58",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "24",
+              "external": "9",
+              "total": "33",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "17",
+              "external": "26",
+              "total": "43",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "24",
+              "total": "40",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "10",
+              "external": "2",
+              "total": "12",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "26",
+              "external": "26",
+              "total": "52",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "24",
+              "external": "24",
+              "total": "48",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "32",
+              "external": "55",
+              "total": "87",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "30",
+              "external": "49",
+              "total": "79",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "35",
+              "external": "50",
+              "total": "85",
               "result": "P"
             }
           ]
@@ -43513,6 +46105,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "26",
+              "external": "28",
+              "total": "54",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "20",
+              "external": "24",
+              "total": "44",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "40",
+              "total": "56",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "12",
+              "external": "35",
+              "total": "47",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "24",
+              "external": "29",
+              "total": "53",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "20",
+              "external": "25",
+              "total": "45",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "34",
+              "external": "55",
+              "total": "89",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "36",
+              "external": "50",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "34",
+              "external": "52",
+              "total": "86",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -43592,6 +46260,82 @@
               "internal": "72",
               "external": "0",
               "total": "72",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "29",
+              "external": "36",
+              "total": "65",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "26",
+              "external": "38",
+              "total": "64",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "24",
+              "external": "42",
+              "total": "66",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "25",
+              "external": "45",
+              "total": "70",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "32",
+              "external": "42",
+              "total": "74",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "36",
+              "external": "36",
+              "total": "72",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "37",
+              "external": "56",
+              "total": "93",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "32",
+              "external": "53",
+              "total": "85",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "35",
+              "external": "53",
+              "total": "88",
               "result": "P"
             }
           ]
@@ -43677,6 +46421,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "24",
+              "external": "9",
+              "total": "33",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "28",
+              "external": "26",
+              "total": "54",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "34",
+              "total": "50",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "10",
+              "external": "15",
+              "total": "25",
+              "result": "F"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "20",
+              "external": "25",
+              "total": "45",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "21",
+              "external": "28",
+              "total": "49",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "34",
+              "external": "55",
+              "total": "89",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "35",
+              "external": "49",
+              "total": "84",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "33",
+              "external": "51",
+              "total": "84",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -43759,6 +46579,82 @@
               "result": "P"
             }
           ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "28",
+              "external": "34",
+              "total": "62",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "32",
+              "external": "45",
+              "total": "77",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "16",
+              "external": "42",
+              "total": "58",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "18",
+              "external": "55",
+              "total": "73",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "32",
+              "external": "40",
+              "total": "72",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "29",
+              "external": "43",
+              "total": "72",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "37",
+              "external": "57",
+              "total": "94",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "34",
+              "external": "52",
+              "total": "86",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "36",
+              "external": "54",
+              "total": "90",
+              "result": "P"
+            }
+          ]
         }
       }
     },
@@ -43838,6 +46734,82 @@
               "internal": "73",
               "external": "0",
               "total": "73",
+              "result": "P"
+            }
+          ]
+        },
+        "sem4": {
+          "subjects": [
+            {
+              "code": "7-8-4-01R20",
+              "name": "DIGITAL ELECTRONICS AND LOGIC DESIGN",
+              "internal": "37",
+              "external": "36",
+              "total": "73",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-02R20",
+              "name": "SIMULATION AND MODELING",
+              "internal": "34",
+              "external": "51",
+              "total": "85",
+              "result": "P"
+            },
+            {
+              "code": "7-3-4-03R20",
+              "name": "MANAGERIAL ECONOMICS AND ACCOUNTANCY",
+              "internal": "32",
+              "external": "40",
+              "total": "72",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-04R20",
+              "name": "COMPUTER ORIENTED NUMERICAL METHODS",
+              "internal": "35",
+              "external": "55",
+              "total": "90",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-05R20",
+              "name": "COMPUTER ORGANIZATION",
+              "internal": "38",
+              "external": "46",
+              "total": "84",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-06R20",
+              "name": "DESIGN AND ANALYSIS OF ALGORITHMS",
+              "internal": "38",
+              "external": "51",
+              "total": "89",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P1",
+              "name": "ASSEMBLY LANGUAGE PROGRAMMING AND VHDL LAB",
+              "internal": "38",
+              "external": "58",
+              "total": "96",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20P2",
+              "name": "ALGORITHMS LAB",
+              "internal": "36",
+              "external": "58",
+              "total": "94",
+              "result": "P"
+            },
+            {
+              "code": "7-8-4-R20S1",
+              "name": "BASIC WEB DESIGNING",
+              "internal": "38",
+              "external": "58",
+              "total": "96",
               "result": "P"
             }
           ]
